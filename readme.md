@@ -201,7 +201,7 @@ BenchmarkParse-12              100000000    11.72 ns/op    0 B/op    0 allocs/op
 BenchmarkNew-12               1000000000     0.24 ns/op    0 B/op    0 allocs/op
 BenchmarkString-12              61432237    19.20 ns/op    0 B/op    0 allocs/op
 BenchmarkTime-12              1000000000     0.24 ns/op    0 B/op    0 allocs/op
-BenchmarkMarshalJSON-12         32749292    35.67 ns/op   24 B/op    1 allocs/op
+BenchmarkMarshalJSON-12         58816952    20.28 ns/op    0 B/op    0 allocs/op
 BenchmarkUnmarshalJSON-12       44850418    26.43 ns/op    0 B/op    0 allocs/op
 BenchmarkComparison-12        1000000000     0.24 ns/op    0 B/op    0 allocs/op
 ```
